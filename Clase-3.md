@@ -24,3 +24,4 @@ Sobrecarga:
 Modularidad:
   Agrupamiento lógico de abstracciones / agrupamiento de clases. Poder crear módulos.
 
+Se realizó una actividad de investigación pequeña acerca de Java como lenguaje de programación y conceptos básicos.
