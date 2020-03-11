@@ -12,4 +12,8 @@ Model: Es el que almacena toda la información que es recibida por el controller
 
 View: El view pide la información del model que va a utilizar para poder mostrarle las salidas del programa al usuario
 
-arreglos, matrices, listas... diferencias
+Abstract Data Types (ADTs)
+Las clases nos permiten esconder los detalles de la app, hacer operaciones con ADTs es como llamar metodos de clases, es como una interfaz de clase con ciertas características.
+Operaciones: opción del diseño del programador, cuidar no exponer los detalles de la implementación.
+
+Arrays: son objetos con un tamaño limitado, no existe una palabra reservada para declarar arreglos.
