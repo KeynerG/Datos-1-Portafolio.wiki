@@ -1,3 +1,7 @@
+Se realizó el quiz número 2 acerca de UML.
+
+Se vió la materia de patrones de diseño.
+
 Patrones creacionales:
 Se enfoca en encapsular el conocimiento de las clases concretas que tiene el sistema
 Oculta como las instancias de las clases se crean y trabajan en conjunto
