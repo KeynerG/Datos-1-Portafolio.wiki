@@ -1,6 +1,6 @@
 Se realizó quiz acerca de conceptos de POO.
 
-...
+Se vió la materia de UML.
 
 UML: Unified Modeling Language.
 Standard language for writing software blueprints.
